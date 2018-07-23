@@ -38,4 +38,6 @@ Welcome to the machine-learning wiki!
 ## 7. 론칭, 모니터링, 그리고 시스템 유지 보수
 # [지도학습](https://github.com/pjhool/machine-learning/wiki/%EC%A7%80%EB%8F%84-%ED%95%99%EC%8A%B5)
 # 비지도 학습
-# 반지도 학습 
+# 준지도 학습
+# 강화 학습
+# 진화 학습 
